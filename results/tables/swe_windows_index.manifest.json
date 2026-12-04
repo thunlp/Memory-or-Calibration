@@ -1,0 +1,26 @@
+{
+  "cache_file": "samples_v4.pt",
+  "cache_sha256": "560ee7245534079cb939b535e9c113cadfc1594e4cb56678458dcd3fe86d2cb6",
+  "counts": {
+    "test": 256,
+    "train": 2048,
+    "val": 256
+  },
+  "fingerprint": {
+    "format": "causal_text_unit",
+    "max_samples": 2048,
+    "max_test_samples": 256,
+    "max_val_samples": 256,
+    "memory_tokens": 256,
+    "old_tokens": 32768,
+    "per_trajectory_cap": 24,
+    "recent_tokens": 1024,
+    "schema_version": 4,
+    "source_fingerprint": "02fb8e0c03e3020f3d87dfce810cc405a5a32dce32c74ca7be67c5f6b6052a69",
+    "split_group": "query_id",
+    "target_tokens": 256,
+    "tokenizer_fingerprint": "16818ab4115cc9eab50bbdad2bfc2eb731c522aabd119950b6350f7694994bf2",
+    "window_policy": "contiguous-complete-units-pending-in-recent"
+  },
+  "index": "results/tables/swe_windows_index.jsonl"
+}

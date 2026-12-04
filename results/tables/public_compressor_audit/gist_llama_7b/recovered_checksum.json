@@ -1,0 +1,10 @@
+{
+  "allsum": 50547.9609375,
+  "atol": 0.1,
+  "base_dir": "<cluster>/compressors/llama-7b",
+  "diff_dir": "<cluster>/compressors/llama-7b-gist-1",
+  "n_tensors": 323,
+  "passed": true,
+  "reference": 50547.957,
+  "tighter_atol_1e-2": true
+}

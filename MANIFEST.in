@@ -1,0 +1,3 @@
+# The sdist/wheel ship only the importable `calibrate` package and its licenses.
+# Tests, scripts and results need the git checkout (see README.md, Quick start).
+prune tests

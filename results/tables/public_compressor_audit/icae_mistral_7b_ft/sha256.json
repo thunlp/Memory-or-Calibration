@@ -1,0 +1,5 @@
+{
+  "base_config_sha256": "2e97da1b1d2b7e7669f0991c186904538c27d4ea56c4fc74e89215e2b2013922",
+  "checkpoint": "<cluster>/compressors/icae/mistral_7b_ft_icae.safetensors",
+  "checkpoint_sha256": "ae637cf4e4fdbe623a4ad606339facf07128ab1dc8a4a6fad9be055e4c3c1f56"
+}

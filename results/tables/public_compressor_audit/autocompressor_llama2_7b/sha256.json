@@ -1,0 +1,9 @@
+{
+  "model_dir": "<cluster>/compressors/AutoCompressor-Llama-2-7b-6k",
+  "sha256": {
+    "config.json": "3e620cd254685e5991040c172615ff72330471627f9c1fb956d42c1ce6a5431d",
+    "pytorch_model-00001-of-00002.bin": "ddccac13a195875898ebe44fbe9f936486a625f2db28bfe3b53e84e8668a8f7f",
+    "pytorch_model-00002-of-00002.bin": "566c8bbc44c41f07ac205f2bcccb4503a8204b7cab15bef718320317eb0ff71f",
+    "pytorch_model.bin.index.json": "c36f406baa147eb323e9f8ae96fbe2270ded7a45aba006714fe21de8eaf6755e"
+  }
+}

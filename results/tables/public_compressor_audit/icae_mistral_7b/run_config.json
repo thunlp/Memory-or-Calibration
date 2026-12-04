@@ -1,0 +1,32 @@
+{
+  "attention": "sdpa",
+  "base": "<cluster>/compressors/Mistral-7B-Instruct-v0.2",
+  "checkpoint": "<cluster>/compressors/icae/mistral_7b_pretrained_icae.safetensors",
+  "checkpoint_role": "pretrained",
+  "cuda": "NVIDIA H100 80GB HBM3",
+  "decoder": "adapter disabled; inputs_embeds = memory hidden states then R then Y; no [INST] and no ae/ft token",
+  "dtype": "bfloat16",
+  "lora": {
+    "alpha": 32,
+    "r": 512,
+    "scaling": 0.0625,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "mean_compression_rate": 4,
+  "mem_size": 128,
+  "n_boot": 10000,
+  "natural_n": 200,
+  "not_scored": "<cluster>/compressors/icae/mistral_7b_ft_icae.safetensors",
+  "python": "<cluster>/omni-agent-memory/venvs/g0-tf4463/bin/python",
+  "source": "<cluster>/compressors/icae-main/code/icae_v2/modeling_icae_multi_span.py",
+  "split_policy": "swe val only; locomo validation conv-47/conv-48; compact-bench first 40 sha256(sample_id) dev sessions; confirm and test unread for scoring",
+  "tasks": [
+    "natural",
+    "swe"
+  ],
+  "torch": "2.11.0+cu130",
+  "transformers": "4.46.3"
+}

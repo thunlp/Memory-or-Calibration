@@ -1,0 +1,12 @@
+{
+  "full_context_nll": 11.37312126159668,
+  "gold_nll": 12.466309547424316,
+  "mismatch_nll": 12.676054954528809,
+  "passed": true,
+  "recent_nll": 12.64167594909668,
+  "softprompt_shape": [
+    1,
+    100,
+    4096
+  ]
+}

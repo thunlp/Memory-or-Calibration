@@ -1,0 +1,451 @@
+{
+  "files": [
+    {
+      "bytes": 86523,
+      "path": "results/per_sample/action_behavior/autocompressor_1a_r512.jsonl",
+      "rows": 60,
+      "sha256": "dcf4936b09b49a26ea0017d7571e35bb511b9aed50ed30984e55b3d7948f89ce"
+    },
+    {
+      "bytes": 379502,
+      "path": "results/per_sample/action_behavior/beacon_1a_r128.jsonl",
+      "rows": 192,
+      "sha256": "030a4117b0ac04f6d48a5c6a68003b81c420811e120a54870ba23b985fd401d6"
+    },
+    {
+      "bytes": 357541,
+      "path": "results/per_sample/action_behavior/beacon_1a_r512.jsonl",
+      "rows": 191,
+      "sha256": "200a9d86f15eadefbc4344a9330aff332abc06feef3620d1abea26945aa630da"
+    },
+    {
+      "bytes": 11159,
+      "path": "results/per_sample/action_behavior/pilot_icae_ft_per_sample.jsonl",
+      "rows": 8,
+      "sha256": "cb3ceb3b341be0eb6a86c9ccdda607fbd74b0318ca66f86a71ab543bcdbfef4b"
+    },
+    {
+      "bytes": 16399,
+      "path": "results/per_sample/action_behavior/pilot_icae_pre_per_sample.jsonl",
+      "rows": 8,
+      "sha256": "aaf719c31424c80cf71cb509861804d273e604e62665e3db3f17536ddd41eebd"
+    },
+    {
+      "bytes": 215555,
+      "path": "results/per_sample/beacon/per_sample_1a_r128.jsonl",
+      "rows": 246,
+      "sha256": "b519028978d8e03d442e6307e1246755f4b8357c331f322bbeed34d480b42bd8"
+    },
+    {
+      "bytes": 214647,
+      "path": "results/per_sample/beacon/per_sample_1a_r512.jsonl",
+      "rows": 245,
+      "sha256": "c46daf9e974252778b30b077083aae648cbffb711d0dde2cf958a8657542f979"
+    },
+    {
+      "bytes": 129702,
+      "path": "results/per_sample/beacon/per_sample_s1_r512.jsonl",
+      "rows": 159,
+      "sha256": "c44166ddd52fb4cf9a06c7b90740eedd1799cdee58de7a4a91f30f996b31018b"
+    },
+    {
+      "bytes": 92100,
+      "path": "results/per_sample/domain_spectrum/autocompressor/rows_calls_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "a1bc03129a07a5270ee5237b1851111544815a85d8548f737c46ab8b3f84e79a"
+    },
+    {
+      "bytes": 90781,
+      "path": "results/per_sample/domain_spectrum/autocompressor/rows_gsm_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "57bc2de74cd51390f0c6c7d6d990880c36e2ce987ee1b6f399a8fef31a17c5b8"
+    },
+    {
+      "bytes": 98508,
+      "path": "results/per_sample/domain_spectrum/autocompressor/rows_repo_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "50dba8008018fbc412d70644f5768e0b1b9fec0eaaaf54cee5a2909f5f7925e5"
+    },
+    {
+      "bytes": 91439,
+      "path": "results/per_sample/domain_spectrum/icae/rows_calls_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "45c3475d43821268af180881c4adcf13f169f33650cb16353dcb6384131d4d56"
+    },
+    {
+      "bytes": 90039,
+      "path": "results/per_sample/domain_spectrum/icae/rows_gsm_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "62934bc570f8ae62bdd5502326604cbe823cc19bc064e2d9a865bc15aa0a566c"
+    },
+    {
+      "bytes": 97916,
+      "path": "results/per_sample/domain_spectrum/icae/rows_repo_h2048_r512.jsonl",
+      "rows": 200,
+      "sha256": "18415170810cc9118175cdb3765f723e4902198613828a5538e01bb4aefe1ceb"
+    },
+    {
+      "bytes": 51304,
+      "path": "results/per_sample/domain_spectrum/redundancy/calls.jsonl",
+      "rows": 200,
+      "sha256": "ba855e8e449b14de8cd0dca93a278977e8354fc9550ec17c10cf2e5b88cddde9"
+    },
+    {
+      "bytes": 50179,
+      "path": "results/per_sample/domain_spectrum/redundancy/gsm.jsonl",
+      "rows": 200,
+      "sha256": "5324e9de0bb2eb6f676bd188d348e3fdcef5f4398b9ec6b5a14db4a6b4ddb182"
+    },
+    {
+      "bytes": 3951,
+      "path": "results/per_sample/domain_spectrum/redundancy/locomo.jsonl",
+      "rows": 15,
+      "sha256": "52501bf8c0145036924c8498acdb7eebb654c97d877d288650ad272b9e23ae8b"
+    },
+    {
+      "bytes": 61878,
+      "path": "results/per_sample/domain_spectrum/redundancy/prose.jsonl",
+      "rows": 198,
+      "sha256": "d5b8bcdcf114306f7de6ad77e0a168de7cafa7ab7a2001fd548ce310c4eff9fc"
+    },
+    {
+      "bytes": 58266,
+      "path": "results/per_sample/domain_spectrum/redundancy/repo.jsonl",
+      "rows": 200,
+      "sha256": "17b9b92d220d9951bd2de01a0680b2ea083cca43dc33ac8e08ca4b76279cf21f"
+    },
+    {
+      "bytes": 78768,
+      "path": "results/per_sample/domain_spectrum/redundancy/swe.jsonl",
+      "rows": 197,
+      "sha256": "08e20ccd9e0a71d242b063707c8da5164f02fb173e6b7de92227e21f31ecfc5a"
+    },
+    {
+      "bytes": 79335,
+      "path": "results/per_sample/gist_raw_reference/alpaca_plus.jsonl",
+      "rows": 200,
+      "sha256": "8fb2455e0eb5f7ecf0e0c5b06527b10c8a1df95bfea2f6304f4211f2f034013e"
+    },
+    {
+      "bytes": 113781,
+      "path": "results/per_sample/icae_native_template/native_template_per_sample.jsonl",
+      "rows": 233,
+      "sha256": "39f836d5dd326abd47b769c9d7e2e8a91fc293eac279ef91439097eedc9f3b26"
+    },
+    {
+      "bytes": 139596,
+      "path": "results/per_sample/icae_native_template/native_template_raw_per_sample.jsonl",
+      "rows": 233,
+      "sha256": "792f7722a6ecb15f8e366a9bbe0c1dbf897d6c7319b1a7c4d85c7ff00ace2c03"
+    },
+    {
+      "bytes": 1483586,
+      "path": "results/per_sample/public/autocompressor/per_sample.jsonl",
+      "rows": 2198,
+      "sha256": "ef51b039ccfb6f4991e446659b92369f9727b6cbc48c0a261f0f8a1820f9f825"
+    },
+    {
+      "bytes": 781420,
+      "path": "results/per_sample/public/gist/per_sample.jsonl",
+      "rows": 1345,
+      "sha256": "772e1b3b3f2b74fcff2569188090373bb956376f59466957777ecb7f9e62251e"
+    },
+    {
+      "bytes": 118798,
+      "path": "results/per_sample/public/gist_alpaca/rows_alpaca_plus.jsonl",
+      "rows": 200,
+      "sha256": "3663a95f9064d9ef0e2c29558cb2f9bfb8bd7c41b2eb2c352219325ed62ca246"
+    },
+    {
+      "bytes": 1011975,
+      "path": "results/per_sample/public/icae_instruct/per_sample.jsonl",
+      "rows": 1851,
+      "sha256": "161f5ad765a83b0dc87576fa3d445cfdcca5b9b40e79a5ea3c4df497de680519"
+    },
+    {
+      "bytes": 1012882,
+      "path": "results/per_sample/public/icae_pretrained/per_sample.jsonl",
+      "rows": 1851,
+      "sha256": "11f57ee05081940628ee853e499033f9a8eb1870854e010732667da52d6af089"
+    },
+    {
+      "bytes": 2020261,
+      "path": "results/per_sample/qformer/donor_drift/samples.jsonl",
+      "rows": 256,
+      "sha256": "64a44e891c47d6ae23ae0697bdc291bc3dadff979501187527933eef02d5a12a"
+    },
+    {
+      "bytes": 135346,
+      "path": "results/per_sample/qformer/retention/swe.jsonl",
+      "rows": 256,
+      "sha256": "6cfc4e0065cfea56678c49945f8ea815c02ecb95e516a9709c99a5b0805541fe"
+    },
+    {
+      "bytes": 106609,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000050/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "6fe8c171c55b29237822bdee1dff6be96bea0e63d551618434285e26178620c0"
+    },
+    {
+      "bytes": 106630,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000100/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "7f0ba84f4e56f44eaf9b446451548d8c9124cff7eb0bbb40baf2707c3c66544b"
+    },
+    {
+      "bytes": 106625,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000150/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "026b17a389838f378de7d5ff6d876100c4c6b2d4f34e1a6d5d6760031d9e9bf6"
+    },
+    {
+      "bytes": 106641,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000200/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "db40cdf2c48c728527e581d50d268a3eb3539efc9db57bcf1a2e39c9046f3669"
+    },
+    {
+      "bytes": 106653,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000250/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "199142cc5d1ee567bcfd2e2628e316fa94d40668920f072e657328a87b727cd4"
+    },
+    {
+      "bytes": 106655,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000300/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "b7c2f0f951e458f246ed4778820d116207cd14a5d60812fb9dd738c2f0b49bd4"
+    },
+    {
+      "bytes": 106664,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000350/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "ecba32f03a873121aee216f7d1e7ad33e3efb74e5142336abc27b2be58db2be7"
+    },
+    {
+      "bytes": 106644,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000400/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "dafdefed51ab8a7c276162aecee09ee23ad51f645f012f4a94685b25ac11ffd6"
+    },
+    {
+      "bytes": 106672,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000450/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "b9d400bb3263dbcdf915309f5b58018c0cd5f84646caf8f84928ac0a78c7a032"
+    },
+    {
+      "bytes": 106654,
+      "path": "results/per_sample/qformer_step_curves/original_qformer/step_000500/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "2b402f1cbf1383bc1ddead7a3773561c5bfe3ebdcc72aa276efe19aced565ec1"
+    },
+    {
+      "bytes": 110770,
+      "path": "results/per_sample/qformer_step_curves/retrain_endpoints/s42/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "343b2cffc02e55e01090e1f81d4a46195561b7e68ccddaf6d775f315f20ca65c"
+    },
+    {
+      "bytes": 110743,
+      "path": "results/per_sample/qformer_step_curves/retrain_endpoints/s43/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "647b8b21149169eca844af7adc9c64a7c75f2a972e39510e69c8d31445566d80"
+    },
+    {
+      "bytes": 106613,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000050/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "6d9b3d3ab62abbb895e0e9fd5b309745537a87163c98c4b268235a0e4c8ca48e"
+    },
+    {
+      "bytes": 106663,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000100/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "1a843c2df65d2d4fd800f7d80fbb5c0a2cf955ed8bb941904a05f9a74cf07ac6"
+    },
+    {
+      "bytes": 106665,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000150/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "034f59bfcd7257e10e8042db3782896575f3a1f7206847ea2b8ab687391682d2"
+    },
+    {
+      "bytes": 106669,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000200/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "02f6a6c54ad6c4ecb455357d705c5f7363da7892059f0844e233c9085d743949"
+    },
+    {
+      "bytes": 106650,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000250/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "374d5469a0382031de663e7d8ea58c23c97198ef81b20169354a3b571be48978"
+    },
+    {
+      "bytes": 106653,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000300/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "88f7c401b6c3489852534d44db7dc69ee35f740757e27a134ceb64bf9ae5d6f2"
+    },
+    {
+      "bytes": 106658,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000350/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "3690c291774823432d97d7bcd6db6cdc36a313f9e75c7392340e66e9f110a79c"
+    },
+    {
+      "bytes": 106664,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000400/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "0a8a87fe83a1d7f279fc380bde4b084c0db90346bdd0e710fd04ac3be8b33b1d"
+    },
+    {
+      "bytes": 106669,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000450/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "06b0dc0f2b6475967eded5573d005e31f78dc9d01dc4903f7d24e55151ff01a9"
+    },
+    {
+      "bytes": 106674,
+      "path": "results/per_sample/qformer_step_curves/retrain_s42/step_000500/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "f1baaddfafa0e0af1bc5d681baec7620c303c75e41a14a5ad2134a6158da5c22"
+    },
+    {
+      "bytes": 106646,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000050/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "2cb36e8999b94c1755dc02f994b37c86850f5f80b0939ec3fb52f866eeabe7d0"
+    },
+    {
+      "bytes": 106655,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000100/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "3c39bd7f426f3975c592aa0a6e9c3e85899a0e706d2f2521c8698d2879d6bd9a"
+    },
+    {
+      "bytes": 106643,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000150/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "d5820db17dafb12297b30b4431a4985a48d6eefc15e862621be903456170c556"
+    },
+    {
+      "bytes": 106661,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000200/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "9acb03593248ccdd96b81b1108a60899d5f5285a402187b5e5ec4fe178db4598"
+    },
+    {
+      "bytes": 106662,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000250/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "7cae76e919784840b8b860c5e78b7b5b50efddf0d96e22cb14c4270f554429d5"
+    },
+    {
+      "bytes": 106668,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000300/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "b7c6da332e6765ef3112707098c844077ba4db322be5825680959c0f44055dc4"
+    },
+    {
+      "bytes": 106654,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000350/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "57c11b1a963174c09d5fd51ccdbcf233aa270c2e5df8625fa5dd65512c0432c9"
+    },
+    {
+      "bytes": 106669,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000400/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "d9a084b99551c0377c270c2e3e337ecce5d47dc465adde2eadcf809b6c1843c6"
+    },
+    {
+      "bytes": 106662,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000450/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "77de3424822e7cb085d03cde0507cb84a1a110f0d28d6dfcc4f1cfff52169c4a"
+    },
+    {
+      "bytes": 106647,
+      "path": "results/per_sample/qformer_step_curves/retrain_s43/step_000500/per_sample.jsonl",
+      "rows": 256,
+      "sha256": "9e406d6593b60ff1b3410c91bc1b538b462b168946024b3753ddd5c3ccd8cb31"
+    },
+    {
+      "bytes": 65691,
+      "path": "results/per_sample/raw_decomposition/autocompressor/calls.jsonl",
+      "rows": 200,
+      "sha256": "74da28417d4daee0fc8039332fff2cffd0774f9b1cea20daa1a7b8122fc15ed9"
+    },
+    {
+      "bytes": 65094,
+      "path": "results/per_sample/raw_decomposition/autocompressor/gsm.jsonl",
+      "rows": 200,
+      "sha256": "29cab735fc4b567a1ef2ded3ce9ae3f941b5a1e6adc4fe1dd39db141b3fa229e"
+    },
+    {
+      "bytes": 70640,
+      "path": "results/per_sample/raw_decomposition/autocompressor/prose.jsonl",
+      "rows": 200,
+      "sha256": "e210374600316f59e5200a351eb840a79543939cffec4ad7556fd6961285b771"
+    },
+    {
+      "bytes": 68755,
+      "path": "results/per_sample/raw_decomposition/autocompressor/repo.jsonl",
+      "rows": 200,
+      "sha256": "e7ec7f0a8dba56f1ac4efd9fc9aa83c38bb0aba8a3bb4ef7a0113a3156376cd4"
+    },
+    {
+      "bytes": 63920,
+      "path": "results/per_sample/raw_decomposition/autocompressor/repo_samerepo.jsonl",
+      "rows": 160,
+      "sha256": "80d85136c9c3e1dc2d3da3fc62c0d8140f5e14bfbf3b29572d49084fdc1243c2"
+    },
+    {
+      "bytes": 81661,
+      "path": "results/per_sample/raw_decomposition/autocompressor/swe.jsonl",
+      "rows": 200,
+      "sha256": "63e80067c72f09f8519d53d8f3c4862c82d554d1e0bad94fc686f9b395c29822"
+    },
+    {
+      "bytes": 65900,
+      "path": "results/per_sample/raw_decomposition/icae/calls.jsonl",
+      "rows": 200,
+      "sha256": "1a04e652a2bc5faed8b3ef671b8350d4758e14fc89fa18ff53cce1dd51146696"
+    },
+    {
+      "bytes": 65157,
+      "path": "results/per_sample/raw_decomposition/icae/gsm.jsonl",
+      "rows": 200,
+      "sha256": "c5c09c8614db0935d2745fffd7c1f5dfe5add5d379cac20b193718d70880a609"
+    },
+    {
+      "bytes": 72556,
+      "path": "results/per_sample/raw_decomposition/icae/prose.jsonl",
+      "rows": 198,
+      "sha256": "3ff830e960bfbdf405457404c27384ba1ed3c769412d54770936e9926ccc73c3"
+    },
+    {
+      "bytes": 69068,
+      "path": "results/per_sample/raw_decomposition/icae/repo.jsonl",
+      "rows": 200,
+      "sha256": "7941e2c7664c2d9eca89eb5e1448bb9ab3fbc94aa7604d503a42be95c3dbdbe9"
+    },
+    {
+      "bytes": 64150,
+      "path": "results/per_sample/raw_decomposition/icae/repo_samerepo.jsonl",
+      "rows": 160,
+      "sha256": "78af40e4894feb88a270a39cce063dc86d5e58e26b65dbeb6f2d92c7c3156056"
+    },
+    {
+      "bytes": 80632,
+      "path": "results/per_sample/raw_decomposition/icae/swe.jsonl",
+      "rows": 197,
+      "sha256": "a952c03044af3536de8249992193532f7ba4db708b99389abde1a694586c42ce"
+    }
+  ],
+  "n_files": 74,
+  "root": "results/per_sample",
+  "total_rows": 22449
+}

@@ -1,0 +1,22 @@
+{
+  "boot_seed": 42,
+  "compact_text_note": "Continuation text keeps user, assistant, and system messages and drops role=tool so tool-result dumps are not the document.",
+  "cuda": "NVIDIA H100 80GB HBM3",
+  "max_position_embeddings": 4096,
+  "model_dir": "<cluster>/compressors/AutoCompressor-Llama-2-7b-6k",
+  "n_boot": 10000,
+  "natural_n": 200,
+  "position_note": "Llama AutoCompressor applies RoPE to soft-prefix tokens. The audit uses that released behavior and does not pass custom position_ids.",
+  "python": "<cluster>/omni-agent-memory/venvs/g0-tf4463/bin/python",
+  "source_dir": "<cluster>/compressors/AutoCompressors-main",
+  "split_policy": "swe val only; locomo validation conv-47/conv-48; compact-bench first 40 sha256(sample_id) dev sessions; confirm and test unread for scoring",
+  "summary_length": 50,
+  "swe_cache": "<cluster>/omni-agent-memory/outputs/qformer_drift/exp1b_v2_16k_s500/samples_v4.pt",
+  "tasks": [
+    "natural",
+    "qa",
+    "swe"
+  ],
+  "torch": "2.11.0+cu130",
+  "transformers": "4.46.3"
+}

@@ -1,0 +1,680 @@
+{
+  "cells": [
+    {
+      "compressor": "Q-Former (in-house)",
+      "delta_calib": {
+        "ci95": [
+          0.4098067639279179,
+          0.4974288401863305
+        ],
+        "mean": 0.4528648751875153,
+        "n": 256
+      },
+      "delta_content": {
+        "ci95": [
+          -0.0029317630687728524,
+          0.005896087008295581
+        ],
+        "mean": 0.0018155812576878816,
+        "n": 256
+      },
+      "delta_total": {
+        "ci95": [
+          0.4115784278110368,
+          0.4988384718890302
+        ],
+        "mean": 0.45468045644520316,
+        "n": 256
+      },
+      "history": 32768,
+      "n": 256,
+      "nll": {
+        "gold": 0.6160906322329538,
+        "mismatch": 0.6179062134906417,
+        "recent": 1.070771088678157
+      },
+      "paper_ref": "Table 1; Table tab:a-strata",
+      "per_sample": "results/per_sample/qformer/donor_drift/samples.jsonl",
+      "recent": 1024,
+      "selector": {
+        "file": "all rows"
+      }
+    },
+    {
+      "compressor": "AutoCompressor",
+      "delta_calib": {
+        "ci_high": 0.6251605393548891,
+        "ci_low": 0.45758499838251926,
+        "excludes_zero": true,
+        "mean": 0.5352047351808507,
+        "n": 233
+      },
+      "delta_content": {
+        "ci_high": 0.2810548753697473,
+        "ci_low": 0.18259007122383608,
+        "excludes_zero": true,
+        "mean": 0.23194713602761854,
+        "n": 233
+      },
+      "delta_total": {
+        "ci_high": 0.8632474835850138,
+        "ci_low": 0.6825690300167886,
+        "excludes_zero": true,
+        "mean": 0.7671518712084693,
+        "n": 233
+      },
+      "history": 2048,
+      "n": 233,
+      "nll": {
+        "gold": 1.6314928104437472,
+        "mismatch": 1.8634399464713658,
+        "recent": 2.3986446816522164
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/autocompressor/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1a_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.7579646262639824,
+        "ci_low": 0.6372329189211925,
+        "excludes_zero": true,
+        "mean": 0.6976516062429206,
+        "n": 233,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "AutoCompressor",
+      "delta_calib": {
+        "ci_high": 0.35376038797199727,
+        "ci_low": 0.25177672661840916,
+        "excludes_zero": true,
+        "mean": 0.30191336162388327,
+        "n": 200
+      },
+      "delta_content": {
+        "ci_high": 0.1560332390666008,
+        "ci_low": 0.06584428086876869,
+        "excludes_zero": true,
+        "mean": 0.1098759214580059,
+        "n": 200
+      },
+      "delta_total": {
+        "ci_high": 0.47384104281663897,
+        "ci_low": 0.3519964442402124,
+        "excludes_zero": true,
+        "mean": 0.41178928308188917,
+        "n": 200
+      },
+      "history": 2048,
+      "n": 200,
+      "nll": {
+        "gold": 1.4495326618105173,
+        "mismatch": 1.5594085832685232,
+        "recent": 1.8613219448924065
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/autocompressor/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1a_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.8300171653274631,
+        "ci_low": 0.6436145545555961,
+        "excludes_zero": true,
+        "mean": 0.7331744026078605,
+        "n": 200,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "AutoCompressor",
+      "delta_calib": {
+        "ci_high": 0.7023783655820695,
+        "ci_low": 0.5218986504900772,
+        "excludes_zero": true,
+        "mean": 0.6043066904608128,
+        "n": 226
+      },
+      "delta_content": {
+        "ci_high": 0.2894969693327372,
+        "ci_low": 0.1884746620085387,
+        "excludes_zero": true,
+        "mean": 0.23926983707774002,
+        "n": 226
+      },
+      "delta_total": {
+        "ci_high": 0.9424358936010209,
+        "ci_low": 0.7560819416447023,
+        "excludes_zero": true,
+        "mean": 0.8435765275385527,
+        "n": 226
+      },
+      "history": 4096,
+      "n": 226,
+      "nll": {
+        "gold": 1.5362867182862443,
+        "mismatch": 1.7755565553639843,
+        "recent": 2.379863245824797
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/autocompressor/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1b_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.7752501679542733,
+        "ci_low": 0.6600731824497744,
+        "excludes_zero": true,
+        "mean": 0.7163626188415905,
+        "n": 226,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "AutoCompressor",
+      "delta_calib": {
+        "ci_high": 0.40203531603423914,
+        "ci_low": 0.2926119521868472,
+        "excludes_zero": true,
+        "mean": 0.3448100053534216,
+        "n": 196
+      },
+      "delta_content": {
+        "ci_high": 0.15723110644184812,
+        "ci_low": 0.06482038342831087,
+        "excludes_zero": true,
+        "mean": 0.1113698982006433,
+        "n": 196
+      },
+      "delta_total": {
+        "ci_high": 0.5201358691770204,
+        "ci_low": 0.3940624160578056,
+        "excludes_zero": true,
+        "mean": 0.4561799035540649,
+        "n": 196
+      },
+      "history": 4096,
+      "n": 196,
+      "nll": {
+        "gold": 1.3884117915770229,
+        "mismatch": 1.4997816897776661,
+        "recent": 1.844591695131088
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/autocompressor/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1b_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.8474259984583884,
+        "ci_low": 0.6722703187832701,
+        "excludes_zero": true,
+        "mean": 0.7558640849082381,
+        "n": 196,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE pretrained",
+      "delta_calib": {
+        "ci_high": 0.7118931748452616,
+        "ci_low": 0.6127246355422065,
+        "excludes_zero": true,
+        "mean": 0.6615361520788701,
+        "n": 233
+      },
+      "delta_content": {
+        "ci_high": 0.21519046881168186,
+        "ci_low": 0.13476029511685023,
+        "excludes_zero": true,
+        "mean": 0.17465495263813902,
+        "n": 233
+      },
+      "delta_total": {
+        "ci_high": 0.8910302945728465,
+        "ci_low": 0.7833136400695523,
+        "excludes_zero": true,
+        "mean": 0.8361911047170091,
+        "n": 233
+      },
+      "history": 2048,
+      "n": 233,
+      "nll": {
+        "gold": 1.5056242582751957,
+        "mismatch": 1.6802792109133349,
+        "recent": 2.3418153629922047
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/icae_pretrained/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1a_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.835023639489669,
+        "ci_low": 0.7481197308931355,
+        "excludes_zero": true,
+        "mean": 0.7911303389226471,
+        "n": 233,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE pretrained",
+      "delta_calib": {
+        "ci_high": 0.5376630433017228,
+        "ci_low": 0.42572519122646546,
+        "excludes_zero": true,
+        "mean": 0.48046748468718553,
+        "n": 197
+      },
+      "delta_content": {
+        "ci_high": 0.11351177487806015,
+        "ci_low": 0.04458197830292174,
+        "excludes_zero": true,
+        "mean": 0.07818537139272327,
+        "n": 197
+      },
+      "delta_total": {
+        "ci_high": 0.6237559998738886,
+        "ci_low": 0.4962983503181317,
+        "excludes_zero": true,
+        "mean": 0.5586528560799088,
+        "n": 197
+      },
+      "history": 2048,
+      "n": 197,
+      "nll": {
+        "gold": 1.237067866994796,
+        "mismatch": 1.3152532383875193,
+        "recent": 1.7957207230747048
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/icae_pretrained/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1a_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.9176245563503637,
+        "ci_low": 0.8056630423021404,
+        "excludes_zero": true,
+        "mean": 0.8600465914712163,
+        "n": 197,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE pretrained",
+      "delta_calib": {
+        "ci_high": 0.7976523501343197,
+        "ci_low": 0.6847372170289358,
+        "excludes_zero": true,
+        "mean": 0.7405677183469137,
+        "n": 225
+      },
+      "delta_content": {
+        "ci_high": 0.24847015261650085,
+        "ci_low": 0.16174676888518863,
+        "excludes_zero": true,
+        "mean": 0.20520616829395294,
+        "n": 225
+      },
+      "delta_total": {
+        "ci_high": 1.003863710694843,
+        "ci_low": 0.886219331158532,
+        "excludes_zero": true,
+        "mean": 0.9457738866408666,
+        "n": 225
+      },
+      "history": 4096,
+      "n": 225,
+      "nll": {
+        "gold": 1.375794042746226,
+        "mismatch": 1.5810002110401788,
+        "recent": 2.3215679293870926
+      },
+      "paper_ref": "Table 1 / Appendix H",
+      "per_sample": "results/per_sample/public/icae_pretrained/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1b_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.8259252554164657,
+        "ci_low": 0.7416063830370174,
+        "excludes_zero": true,
+        "mean": 0.7830282996892737,
+        "n": 225,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE pretrained",
+      "delta_calib": {
+        "ci_high": 0.5890826335720097,
+        "ci_low": 0.46665064288148034,
+        "excludes_zero": true,
+        "mean": 0.5270232276137298,
+        "n": 192
+      },
+      "delta_content": {
+        "ci_high": 0.14849776664050296,
+        "ci_low": 0.07320261399339263,
+        "excludes_zero": true,
+        "mean": 0.11034568273074304,
+        "n": 192
+      },
+      "delta_total": {
+        "ci_high": 0.7082528565855076,
+        "ci_low": 0.5689165396227812,
+        "excludes_zero": true,
+        "mean": 0.6373689103444727,
+        "n": 192
+      },
+      "history": 4096,
+      "n": 192,
+      "nll": {
+        "gold": 1.1384920300721812,
+        "mismatch": 1.2488377128029242,
+        "recent": 1.7758609404166539
+      },
+      "paper_ref": "Table 1 / Appendix H",
+      "per_sample": "results/per_sample/public/icae_pretrained/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1b_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.8801537666790271,
+        "ci_low": 0.7746839931607357,
+        "excludes_zero": true,
+        "mean": 0.8268731327495946,
+        "n": 192,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE instruct",
+      "delta_calib": {
+        "ci_high": 0.11825538903091087,
+        "ci_low": -0.015651622875053995,
+        "excludes_zero": false,
+        "mean": 0.05095028512723456,
+        "n": 233
+      },
+      "delta_content": {
+        "ci_high": 0.3974369223281549,
+        "ci_low": 0.27199116771313253,
+        "excludes_zero": true,
+        "mean": 0.3345232323259755,
+        "n": 233
+      },
+      "delta_total": {
+        "ci_high": 0.4545508882134769,
+        "ci_low": 0.31762013517224225,
+        "excludes_zero": true,
+        "mean": 0.38547351745321,
+        "n": 233
+      },
+      "history": 2048,
+      "n": 233,
+      "nll": {
+        "gold": 1.9563418455389947,
+        "mismatch": 2.29086507786497,
+        "recent": 2.3418153629922047
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/icae_instruct/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1a_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.28383750826105514,
+        "ci_low": -0.04577832442818903,
+        "excludes_zero": false,
+        "mean": 0.13217583782112624,
+        "n": 233,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE instruct",
+      "delta_calib": {
+        "ci_high": 0.12275740165773988,
+        "ci_low": -0.007043149454642068,
+        "excludes_zero": false,
+        "mean": 0.057016704080219804,
+        "n": 197
+      },
+      "delta_content": {
+        "ci_high": 0.222057381824491,
+        "ci_low": 0.11896441937400605,
+        "excludes_zero": true,
+        "mean": 0.16929960820048592,
+        "n": 197
+      },
+      "delta_total": {
+        "ci_high": 0.2941278607636539,
+        "ci_low": 0.16122749553719148,
+        "excludes_zero": true,
+        "mean": 0.22631631228070573,
+        "n": 197
+      },
+      "history": 2048,
+      "n": 197,
+      "nll": {
+        "gold": 1.569404410793999,
+        "mismatch": 1.7387040189944851,
+        "recent": 1.7957207230747048
+      },
+      "paper_ref": "Table 1",
+      "per_sample": "results/per_sample/public/icae_instruct/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1a_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 0.4689090802503291,
+        "ci_low": -0.039000370528934965,
+        "excludes_zero": false,
+        "mean": 0.2519336918564693,
+        "n": 197,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE instruct",
+      "delta_calib": {
+        "ci_high": -0.3733450396855672,
+        "ci_low": -0.5300935722721948,
+        "excludes_zero": true,
+        "mean": -0.4523268648650911,
+        "n": 225
+      },
+      "delta_content": {
+        "ci_high": 0.41528814448250667,
+        "ci_low": 0.29443305148018734,
+        "excludes_zero": true,
+        "mean": 0.35511156770918106,
+        "n": 225
+      },
+      "delta_total": {
+        "ci_high": -0.021796460416581894,
+        "ci_low": -0.17323449333508809,
+        "excludes_zero": true,
+        "mean": -0.09721529715591007,
+        "n": 225
+      },
+      "history": 4096,
+      "n": 225,
+      "nll": {
+        "gold": 2.4187832265430025,
+        "mismatch": 2.773894794252184,
+        "recent": 2.3215679293870926
+      },
+      "paper_ref": "Table 1 / Appendix H",
+      "per_sample": "results/per_sample/public/icae_instruct/per_sample.jsonl",
+      "recent": 128,
+      "selector": {
+        "setting": "1b_r128",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 16.052187686475555,
+        "ci_low": 2.816776667942491,
+        "excludes_zero": true,
+        "mean": 4.652836313812497,
+        "n": 225,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "ICAE instruct",
+      "delta_calib": {
+        "ci_high": -0.27663269320813316,
+        "ci_low": -0.4285912428749725,
+        "excludes_zero": true,
+        "mean": -0.35183292095704627,
+        "n": 192
+      },
+      "delta_content": {
+        "ci_high": 0.265882051937903,
+        "ci_low": 0.16316319536417723,
+        "excludes_zero": true,
+        "mean": 0.21466608547295132,
+        "n": 192
+      },
+      "delta_total": {
+        "ci_high": -0.06747090583667159,
+        "ci_low": -0.2068835497678568,
+        "excludes_zero": true,
+        "mean": -0.13716683548409492,
+        "n": 192
+      },
+      "history": 4096,
+      "n": 192,
+      "nll": {
+        "gold": 1.9130277759007488,
+        "mismatch": 2.1276938613737,
+        "recent": 1.7758609404166539
+      },
+      "paper_ref": "Table 1 / Appendix H",
+      "per_sample": "results/per_sample/public/icae_instruct/per_sample.jsonl",
+      "recent": 512,
+      "selector": {
+        "setting": "1b_r512",
+        "task": "swe"
+      },
+      "share_calib": {
+        "ci_high": 4.42962045484599,
+        "ci_low": 1.907520691594744,
+        "excludes_zero": true,
+        "mean": 2.5649999120803715,
+        "n": 192,
+        "n_defined": 10000
+      }
+    },
+    {
+      "compressor": "Activation Beacon (ratio=8)",
+      "delta_calib": {
+        "ci95": [
+          0.3099928574974527,
+          0.5569373487420223
+        ],
+        "mean": 0.43080067169314196,
+        "n": 237
+      },
+      "delta_content": {
+        "ci95": [
+          0.7409445325282052,
+          0.8539170407796208
+        ],
+        "mean": 0.7974882902978342,
+        "n": 237
+      },
+      "delta_total": {
+        "ci95": [
+          1.0873531469061404,
+          1.3759376976308944
+        ],
+        "mean": 1.228288961990976,
+        "n": 237
+      },
+      "history": 2048,
+      "n": 237,
+      "nll": {
+        "gold": 1.1389122736101915,
+        "mismatch": 1.9364005639080257,
+        "recent": 2.3672012356011676
+      },
+      "paper_ref": "Table 1 supplement; fig_retention data",
+      "per_sample": "results/per_sample/beacon/per_sample_1a_r128.jsonl",
+      "recent": 128,
+      "selector": {
+        "file": "all rows",
+        "ratio": 8
+      }
+    },
+    {
+      "compressor": "Activation Beacon (ratio=8)",
+      "delta_calib": {
+        "ci95": [
+          0.3277530256421008,
+          0.6184412099896593
+        ],
+        "mean": 0.46914455735302985,
+        "n": 235
+      },
+      "delta_content": {
+        "ci95": [
+          0.3481484621129137,
+          0.41412988939183826
+        ],
+        "mean": 0.3800753970729544,
+        "n": 235
+      },
+      "delta_total": {
+        "ci95": [
+          0.7010287122206486,
+          1.0059784723089096
+        ],
+        "mean": 0.8492199544259842,
+        "n": 235
+      },
+      "history": 2048,
+      "n": 235,
+      "nll": {
+        "gold": 0.8968364279954991,
+        "mismatch": 1.2769118250684535,
+        "recent": 1.7460563824214834
+      },
+      "paper_ref": "Table 1 supplement; fig_retention data",
+      "per_sample": "results/per_sample/beacon/per_sample_1a_r512.jsonl",
+      "recent": 512,
+      "selector": {
+        "file": "all rows",
+        "ratio": 8
+      }
+    }
+  ],
+  "paper_ref": "Table 1 and appendix SWE table",
+  "protocol": "Recent/Gold/Mismatch with 10k paired bootstrap, seed 42"
+}

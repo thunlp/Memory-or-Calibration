@@ -1,0 +1,27 @@
+{
+  "sample_id": "alpaca_plus_unseen#0000",
+  "mask": "attention_mask_gist=None → ones_gist_mask (R/Y attend to H and the <GIST> position)",
+  "layout": "H | <GIST>×1 | R | Y",
+  "spans": [
+    {
+      "span": "H",
+      "n_tokens": 12
+    },
+    {
+      "span": "<GIST>",
+      "n_tokens": 1,
+      "token_ids": [
+        32000
+      ]
+    },
+    {
+      "span": "R",
+      "n_tokens": 14
+    },
+    {
+      "span": "Y",
+      "n_tokens": 3
+    }
+  ],
+  "full_length": 30
+}

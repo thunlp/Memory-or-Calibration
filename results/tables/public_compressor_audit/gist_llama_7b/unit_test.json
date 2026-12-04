@@ -1,0 +1,29 @@
+{
+  "bf16_rejected": {
+    "hidden_max_abs": 0.375,
+    "kv_max_abs": 0.125,
+    "logits_max_abs": 0.125,
+    "nll_max_abs": 0.0287628173828125,
+    "used_for_scoring": false,
+    "wrong_offset_logits_max_abs": 10.75
+  },
+  "checksum": {
+    "allsum": 50547.9609375,
+    "atol": 0.1,
+    "base_dir": "<cluster>/compressors/llama-7b",
+    "diff_dir": "<cluster>/compressors/llama-7b-gist-1",
+    "n_tensors": 323,
+    "passed": true,
+    "reference": 50547.957,
+    "tighter_atol_1e-2": true
+  },
+  "fp32": {
+    "hidden_max_abs": 0.00025177001953125,
+    "kv_max_abs": 9.012222290039062e-05,
+    "logits_max_abs": 0.0002002716064453125,
+    "nll_max_abs": 1.049041748046875e-05,
+    "wrong_offset_logits_max_abs": 13.643840789794922
+  },
+  "passed": true,
+  "scoring_dtype": "float32"
+}

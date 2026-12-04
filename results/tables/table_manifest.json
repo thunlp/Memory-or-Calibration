@@ -1,0 +1,84 @@
+{
+  "beacon_retention_table.json": {
+    "build": "recomputed from per-sample rows",
+    "description": "Activation Beacon retention, format bias and calibration-share difference",
+    "generator": "calibrate/compressors/beacon/retention_table.py --audit-dir <copy of results/per_sample/beacon>",
+    "inputs": [
+      "results/per_sample/beacon/"
+    ],
+    "paper_ref": [
+      "fig_retention",
+      "Beacon supplement"
+    ]
+  },
+  "t1_swe.json": {
+    "build": "Q-Former and Beacon cells recomputed from per-sample rows; AutoCompressor and ICAE cells copied from the audit summaries (examples/decompose_one_cell.py and tests/test_examples.py recompute them from the per-sample rows named by each cell)",
+    "description": "SWE main table",
+    "generator": "scripts/build_tables.py",
+    "inputs": [
+      "results/per_sample/qformer/donor_drift/samples.jsonl",
+      "results/per_sample/beacon/",
+      "results/tables/public_compressor_audit/",
+      "results/per_sample/public/"
+    ],
+    "paper_ref": [
+      "Table 1",
+      "appendix same/cross-repo strata table (tab:a-strata)"
+    ]
+  },
+  "t2_domain.json": {
+    "build": "assembled from the audit summaries; per-sample rows are in the listed per-sample folders",
+    "description": "Raw-text decomposition, six-domain spectrum and Gist Alpaca+ raw reference",
+    "generator": "scripts/build_tables.py",
+    "inputs": [
+      "results/tables/supplements/raw_decomposition/",
+      "results/tables/supplements/domain_spectrum/",
+      "results/tables/supplements/gist_raw_reference/",
+      "results/per_sample/raw_decomposition/",
+      "results/per_sample/domain_spectrum/",
+      "results/per_sample/gist_raw_reference/"
+    ],
+    "paper_ref": [
+      "Tables 2-5",
+      "appendix domain tables"
+    ]
+  },
+  "t3_retention.json": {
+    "build": "assembled from the retention audit summary",
+    "description": "Raw-text retention, paired gaps and format bias",
+    "generator": "scripts/build_tables.py",
+    "inputs": [
+      "results/tables/supplements/retention_and_qformer_raw/",
+      "results/per_sample/raw_decomposition/",
+      "results/per_sample/qformer/retention/"
+    ],
+    "paper_ref": [
+      "retention table (tab:retention)",
+      "fig_retention"
+    ]
+  },
+  "t4_action.json": {
+    "build": "recomputed from per-sample rows",
+    "description": "Five action metrics with iid and trajectory-cluster CIs",
+    "generator": "calibrate/audit/export_behavior_metrics.py",
+    "inputs": [
+      "results/per_sample/action_behavior/beacon_1a_r512.jsonl",
+      "results/per_sample/action_behavior/beacon_1a_r128.jsonl",
+      "results/per_sample/action_behavior/autocompressor_1a_r512.jsonl"
+    ],
+    "paper_ref": [
+      "action-level section"
+    ]
+  },
+  "t6_step_curves.json": {
+    "build": "combined from the per-series step curves",
+    "description": "Q-Former step dynamics on existing checkpoints (also .csv and .md)",
+    "generator": "calibrate/qformer/summarize_step_curves.py",
+    "inputs": [
+      "results/per_sample/qformer_step_curves/"
+    ],
+    "paper_ref": [
+      "Q-Former step dynamics (appendix)"
+    ]
+  }
+}

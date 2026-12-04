@@ -1,0 +1,12 @@
+{
+  "model_path": "<cluster>/omni-agent-memory/models/MiniCPM5-2.6B-step50-hf.chat_template_v1.2.0",
+  "history_budget": 2048,
+  "truncation": "old_ids[-2048:] when len(old)>2048 else full old",
+  "cache_old_budget": 32768,
+  "n_val": 256,
+  "n_history_clipped": 256,
+  "n_history_unclipped": 0,
+  "max_position_embeddings": 524288,
+  "max_old_plus_recent_plus_target": 3260,
+  "fits_without_extrapolation": true
+}

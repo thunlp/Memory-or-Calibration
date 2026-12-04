@@ -1,0 +1,7 @@
+{
+  "<cluster>/compressors/llama-7b-gist-1/config.json": "5a99dbd2825f68ade122a47fe4b06e50f5159be86ee28931739466db9fc9286a",
+  "<cluster>/compressors/llama-7b-gist-1/pytorch_model-00001-of-00003.bin": "1696787f0857d7cf660a5723ca9692b2867acd5cfd61beb6e5d0a60f5899a84a",
+  "<cluster>/compressors/llama-7b-gist-1/pytorch_model-00002-of-00003.bin": "25207a69d5f1108000602c0cd6800a9a61f9eca1f3321dcc5fad5fbc2ff7bc2c",
+  "<cluster>/compressors/llama-7b-gist-1/pytorch_model-00003-of-00003.bin": "0debf53d2f80dee7956aac96a1429b351ffd1dabf9b86433ddce7c3e9df22a14",
+  "<cluster>/compressors/llama-7b-gist-1/pytorch_model.bin.index.json": "0e8865cf1c09c5f82fce56838736fed80a20ecebec9e7bb3c44eeea5c787ec43"
+}

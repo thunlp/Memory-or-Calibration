@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying write-up."
+title: "Memory or Calibration? Auditing Whether Context Compressors Actually Encode Instance History"
+type: software
+authors:
+  - family-names: "Ren"
+    given-names: "Jialin"
+  - family-names: "Lu"
+    given-names: "Yaxi"
+  - family-names: "Gong"
+    given-names: "Kaisong"
+  - family-names: "Liu"
+    given-names: "Yao"
+  - family-names: "Lin"
+    given-names: "Yankai"
+license:
+  - MIT
+  - Apache-2.0
+repository-code: "https://github.com/thunlp/Memory-or-Calibration"
+preferred-citation:
+  type: generic
+  title: "Memory or Calibration? Auditing Whether Context Compressors Actually Encode Instance History"
+  authors:
+    - family-names: "Ren"
+      given-names: "Jialin"
+    - family-names: "Lu"
+      given-names: "Yaxi"
+    - family-names: "Gong"
+      given-names: "Kaisong"
+    - family-names: "Liu"
+      given-names: "Yao"
+    - family-names: "Lin"
+      given-names: "Yankai"
+  year: 2026

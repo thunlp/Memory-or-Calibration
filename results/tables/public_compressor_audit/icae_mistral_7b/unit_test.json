@@ -1,0 +1,20 @@
+{
+  "lora_layers": 64,
+  "lora_on_vs_off_max_abs": 59.390625,
+  "memory_2048": [
+    1,
+    512,
+    4096
+  ],
+  "memory_512": [
+    1,
+    128,
+    4096
+  ],
+  "memory_embed_max_abs": 0.0,
+  "nll_gold": 10.06877326965332,
+  "nll_mismatch": 10.071191787719727,
+  "nll_recent": 10.824556350708008,
+  "random_memory_cosine": 0.9773993492126465,
+  "scaling": 0.0625
+}

@@ -1,0 +1,103 @@
+{
+  "alpaca_plus_validation_unseen": {
+    "decomposition": {
+      "delta_calib": {
+        "ci_high": -0.5283172601670958,
+        "ci_low": -0.7581034951284528,
+        "excludes_zero": true,
+        "mean": -0.6402360794326524,
+        "n": 200
+      },
+      "delta_content": {
+        "ci_high": 1.454492199680244,
+        "ci_low": 1.0524223310223897,
+        "excludes_zero": true,
+        "mean": 1.2455200480573694,
+        "n": 200
+      },
+      "delta_mean_calib": {
+        "ci_high": -2.386392855849117,
+        "ci_low": -3.293523955605924,
+        "excludes_zero": true,
+        "mean": -2.8351493392232805,
+        "n": 200
+      },
+      "delta_total": {
+        "ci_high": 0.7782160015864065,
+        "ci_low": 0.4465787320412346,
+        "excludes_zero": true,
+        "mean": 0.6052839686247171,
+        "n": 200
+      },
+      "identity_max_abs_gap": 0.0,
+      "n": 200,
+      "n_full_context": 200,
+      "n_gold_better_than_mismatch": 190,
+      "n_gold_better_than_recent": 166,
+      "nll": {
+        "FullContext": 1.1513386665435974,
+        "GoldMemory": 1.2023405804214418,
+        "MeanMemory": 4.642773888269439,
+        "MismatchMemory": 2.447860628478811,
+        "RecentOnly": 1.8076245490461589
+      },
+      "share_calib": {
+        "ci_high": -0.7726948488638818,
+        "ci_low": -1.4882402487999817,
+        "excludes_zero": true,
+        "mean": -1.0577449802401853,
+        "n": 200,
+        "n_defined": 10000
+      },
+      "share_content": {
+        "ci_high": 2.488075294364867,
+        "ci_low": 1.772464930416147,
+        "excludes_zero": true,
+        "mean": 2.0577449802401855,
+        "n": 200,
+        "n_defined": 10000
+      },
+      "verdict": {
+        "apparent_gain": true,
+        "content_ci_includes_zero": false,
+        "label": "content_dominant",
+        "supports_soft_prefix_calibration_confound": false
+      }
+    },
+    "geometry": {
+      "cosine_across_group_mean": 0.715254545211792,
+      "cosine_offdiag_mean": 0.715254545211792,
+      "cosine_within_group_mean": null,
+      "gist_tokens": 1,
+      "hidden": 128,
+      "memory_layout": "layers x {key,value} x heads x gist_tokens x head_dim",
+      "n": 200,
+      "n_pairs_gist_index_differs": 175,
+      "n_samples": 200,
+      "n_unique_memories": 200,
+      "norm_l2": {
+        "max": 595.4207763671875,
+        "mean": 561.7184448242188,
+        "min": 538.236083984375,
+        "std": 10.63691234588623
+      },
+      "soft_len": 32
+    },
+    "lengths": {
+      "h": 15.85,
+      "r": 21.99,
+      "soft": 1.0,
+      "y": 33.135
+    },
+    "n": 200,
+    "window_meta": {
+      "n": 200,
+      "n_file": 1000,
+      "n_unique_instructions": 200,
+      "n_with_input": 200,
+      "skipped": [],
+      "source_index_first": 0,
+      "source_index_last": 199
+    }
+  }
+}

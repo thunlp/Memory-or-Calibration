@@ -1,0 +1,74 @@
+{
+  "checkpoint": "<cluster>/Memory-or-Calibration/experiments_supplement/qformer_step_curves/retrain_s43/step_000100.pt",
+  "delta_calib": {
+    "cluster": {
+      "ci95": [
+        0.38119214272637164,
+        0.5293169267136942
+      ],
+      "mean": 0.45478863557218574,
+      "n": 256,
+      "n_clusters": 18
+    },
+    "iid": {
+      "ci95": [
+        0.41083620890276507,
+        0.500448121514637
+      ],
+      "mean": 0.45478863557218574,
+      "n": 256
+    }
+  },
+  "delta_content": {
+    "cluster": {
+      "ci95": [
+        0.008643234126358867,
+        0.016851197702816796
+      ],
+      "mean": 0.01264361830544658,
+      "n": 256,
+      "n_clusters": 18
+    },
+    "iid": {
+      "ci95": [
+        0.008769646054133773,
+        0.016726350877434015
+      ],
+      "mean": 0.01264361830544658,
+      "n": 256
+    }
+  },
+  "delta_total": {
+    "cluster": {
+      "ci95": [
+        0.3943788235293888,
+        0.5408850310800167
+      ],
+      "mean": 0.4674322538776323,
+      "n": 256,
+      "n_clusters": 18
+    },
+    "iid": {
+      "ci95": [
+        0.4226972031465266,
+        0.5136257362028118
+      ],
+      "mean": 0.4674322538776323,
+      "n": 256
+    }
+  },
+  "fixed_arm_max_abs_full_diff": 0.0,
+  "fixed_arm_max_abs_recent_diff": 0.0,
+  "memory_mean_pairwise_cosine_i_neq_j": 0.9877079725265503,
+  "n": 256,
+  "n_cross": 180,
+  "n_same": 76,
+  "nll": {
+    "FullRawWindow": 0.5282168427365832,
+    "Gold": 0.6033388348005246,
+    "Mismatch": 0.6159824531059712,
+    "Recent": 1.070771088678157
+  },
+  "series": "retrain_s43",
+  "step": 100
+}

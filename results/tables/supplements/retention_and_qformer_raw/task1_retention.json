@@ -1,0 +1,579 @@
+[
+  {
+    "decoder": "autocompressor",
+    "domain": "swe",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.1098759214580059,
+      "ci_low": 0.06584428086876869,
+      "ci_high": 0.1560332390666008,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.30191336162388327,
+      "ci_low": 0.25177672661840916,
+      "ci_high": 0.35376038797199727,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.1760063800960779,
+      "ci_low": 0.12279045663774013,
+      "ci_high": 0.22887062229216099,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": 0.5581476725637913,
+      "ci_low": 0.48338625580072403,
+      "ci_high": 0.6344393548369408,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.6242723780696309,
+      "ci_low": 0.42957748465017787,
+      "ci_high": 0.8403055485360924,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 200,
+      "mean": 0.5409202196205114,
+      "ci_low": 0.4995018611221306,
+      "ci_high": 0.579084341556294,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.624 [0.430, 0.840]",
+    "calib_retention_report": "0.541 [0.500, 0.579]"
+  },
+  {
+    "decoder": "autocompressor",
+    "domain": "prose",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.05277828730642795,
+      "ci_low": 0.03475724697113037,
+      "ci_high": 0.06969663284718991,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.003118494041264057,
+      "ci_low": -0.008443688862025739,
+      "ci_high": 0.015009946599602699,
+      "excludes_zero": false
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.18743867360055447,
+      "ci_low": 0.09882587023079395,
+      "ci_high": 0.28181825548410416,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": -0.01275273073464632,
+      "ci_low": -0.09548796758055687,
+      "ci_high": 0.05698518890887499,
+      "excludes_zero": false
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.28157629528953215,
+      "ci_low": 0.20407651528580448,
+      "ci_high": 0.4303475667407944,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": null,
+    "content_retention_report": "0.282 [0.204, 0.430]",
+    "calib_retention_report": "not reported (denominator not significantly positive)"
+  },
+  {
+    "decoder": "autocompressor",
+    "domain": "repo",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.048802489638328554,
+      "ci_low": 0.03710916399955749,
+      "ci_high": 0.061603177487850186,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": -0.01344257265329361,
+      "ci_low": -0.018441580533981324,
+      "ci_high": -0.008622120320796966,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.14427415996789933,
+      "ci_low": 0.1184195476770401,
+      "ci_high": 0.1715345162153244,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": -0.0036405110359191894,
+      "ci_low": -0.018220171928405762,
+      "ci_high": 0.007489547729492187,
+      "excludes_zero": false
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.3382621645427497,
+      "ci_low": 0.2721073972531279,
+      "ci_high": 0.40883059687526097,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": null,
+    "content_retention_report": "0.338 [0.272, 0.409]",
+    "calib_retention_report": "not reported (denominator not significantly positive)"
+  },
+  {
+    "decoder": "autocompressor",
+    "domain": "calls",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.008343599252402783,
+      "ci_low": -0.006134722791612149,
+      "ci_high": 0.022472378350794315,
+      "excludes_zero": false
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.1776104674488306,
+      "ci_low": 0.1550681971758604,
+      "ci_high": 0.2005811996757984,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.028214908861555157,
+      "ci_low": 0.019925692402757704,
+      "ci_high": 0.037000057203695175,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": 0.3854870979487896,
+      "ci_low": 0.34125832743942736,
+      "ci_high": 0.4299827884882689,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.2957159738967485,
+      "ci_low": -0.23953614821620028,
+      "ci_high": 0.7866593757555712,
+      "excludes_zero": false,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 200,
+      "mean": 0.46074296232976764,
+      "ci_low": 0.4335449573189537,
+      "ci_high": 0.48847761474838336,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.296 [-0.240, 0.787]",
+    "calib_retention_report": "0.461 [0.434, 0.488]"
+  },
+  {
+    "decoder": "autocompressor",
+    "domain": "gsm",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 1.671731472015381e-05,
+      "ci_low": -0.0022558099031448364,
+      "ci_high": 0.002265878915786743,
+      "excludes_zero": false
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.03356999188661575,
+      "ci_low": 0.03042770564556122,
+      "ci_high": 0.03670995444059372,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": -0.0029480183124542237,
+      "ci_low": -0.0067859762907028194,
+      "ci_high": 0.00085691899061203,
+      "excludes_zero": false
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": 0.032448891699314114,
+      "ci_low": 0.0275130695104599,
+      "ci_high": 0.03744540125131607,
+      "excludes_zero": true
+    },
+    "content_retention": null,
+    "calib_retention": {
+      "n": 200,
+      "mean": 1.0345497219963704,
+      "ci_low": 0.9126166848381724,
+      "ci_high": 1.1910446631810139,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "not reported (denominator not significantly positive)",
+    "calib_retention_report": "1.035 [0.913, 1.191]"
+  },
+  {
+    "decoder": "icae",
+    "domain": "swe",
+    "n": 197,
+    "compressor_delta_content": {
+      "n": 197,
+      "mean": 0.07818537139272327,
+      "ci_low": 0.04458197830292174,
+      "ci_high": 0.11351177487806015,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 197,
+      "mean": 0.48046748468718553,
+      "ci_low": 0.42572519122646546,
+      "ci_high": 0.5376630433017228,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 197,
+      "mean": 0.2020486001171134,
+      "ci_low": 0.14580662179795015,
+      "ci_high": 0.2608338062495447,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 197,
+      "mean": 0.7880058290465229,
+      "ci_low": 0.6920326754148236,
+      "ci_high": 0.8872655972384559,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 197,
+      "mean": 0.3869631927536479,
+      "ci_low": 0.26596260359072493,
+      "ci_high": 0.497014614841608,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 197,
+      "mean": 0.6097258002120938,
+      "ci_low": 0.5776974868822857,
+      "ci_high": 0.6441942736203464,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.387 [0.266, 0.497]",
+    "calib_retention_report": "0.610 [0.578, 0.644]"
+  },
+  {
+    "decoder": "icae",
+    "domain": "prose",
+    "n": 198,
+    "compressor_delta_content": {
+      "n": 198,
+      "mean": 0.050585109947456255,
+      "ci_low": 0.029740576829874153,
+      "ci_high": 0.07253550844869078,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 198,
+      "mean": 0.04594222703628769,
+      "ci_low": 0.0341416805173562,
+      "ci_high": 0.05995205539570312,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 198,
+      "mean": 0.1951197406744008,
+      "ci_low": 0.1349364064697125,
+      "ci_high": 0.25133672374857896,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 198,
+      "mean": 0.04309418214122868,
+      "ci_low": 0.011762310052290559,
+      "ci_high": 0.08690777247315366,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 198,
+      "mean": 0.25925162555370745,
+      "ci_low": 0.19554662513859722,
+      "ci_high": 0.3188541580739849,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 198,
+      "mean": 1.066088848970967,
+      "ci_low": 0.658872462689605,
+      "ci_high": 3.130855732723386,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.259 [0.196, 0.319]",
+    "calib_retention_report": "1.066 [0.659, 3.131]"
+  },
+  {
+    "decoder": "icae",
+    "domain": "repo",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.031173685938119887,
+      "ci_low": 0.023519188240170477,
+      "ci_high": 0.04002630449831486,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.028381577655673028,
+      "ci_low": 0.02425662651658058,
+      "ci_high": 0.03255216836929321,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.15133076472207904,
+      "ci_low": 0.12877210637554526,
+      "ci_high": 0.17593610197305679,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": -0.009872421137988568,
+      "ci_low": -0.013618996106088162,
+      "ci_high": -0.0061155293509364125,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.20599701584387534,
+      "ci_low": 0.1737210961377652,
+      "ci_high": 0.23810016152999836,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": null,
+    "content_retention_report": "0.206 [0.174, 0.238]",
+    "calib_retention_report": "not reported (denominator not significantly positive)"
+  },
+  {
+    "decoder": "icae",
+    "domain": "calls",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": 0.0008459536265581847,
+      "ci_low": -0.00801434357650578,
+      "ci_high": 0.009398670634254813,
+      "excludes_zero": false
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.22921732190996408,
+      "ci_low": 0.19800116177648305,
+      "ci_high": 0.2613648928143084,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": 0.022070979438722133,
+      "ci_low": 0.013914157375693322,
+      "ci_high": 0.030413148228544743,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": 0.43096270570531486,
+      "ci_low": 0.3797223059087992,
+      "ci_high": 0.48379190508276226,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 200,
+      "mean": 0.0383287759796474,
+      "ci_low": -0.4194094286304159,
+      "ci_high": 0.4312676229670517,
+      "excludes_zero": false,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 200,
+      "mean": 0.5318727557523251,
+      "ci_low": 0.5073323208334642,
+      "ci_high": 0.555118294183982,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.038 [-0.419, 0.431]",
+    "calib_retention_report": "0.532 [0.507, 0.555]"
+  },
+  {
+    "decoder": "icae",
+    "domain": "gsm",
+    "n": 200,
+    "compressor_delta_content": {
+      "n": 200,
+      "mean": -0.00018032863736152648,
+      "ci_low": -0.0017001859843730927,
+      "ci_high": 0.0013195602595806122,
+      "excludes_zero": false
+    },
+    "compressor_delta_calib": {
+      "n": 200,
+      "mean": 0.08785807326436043,
+      "ci_low": 0.08158777862787246,
+      "ci_high": 0.0940184037387371,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 200,
+      "mean": -0.004650539159774781,
+      "ci_low": -0.00885370522737503,
+      "ci_high": -0.0003733581304550171,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 200,
+      "mean": 0.0620897476375103,
+      "ci_low": 0.056425789892673495,
+      "ci_high": 0.06777753904461861,
+      "excludes_zero": true
+    },
+    "content_retention": null,
+    "calib_retention": {
+      "n": 200,
+      "mean": 1.4150173999303342,
+      "ci_low": 1.3162251856554612,
+      "ci_high": 1.5285545865547987,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "not reported (denominator not significantly positive)",
+    "calib_retention_report": "1.415 [1.316, 1.529]"
+  },
+  {
+    "decoder": "icae_ft",
+    "domain": "swe",
+    "n": 197,
+    "compressor_delta_content": {
+      "n": 197,
+      "mean": 0.16929960820048592,
+      "ci_low": 0.11896441937400605,
+      "ci_high": 0.222057381824491,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 197,
+      "mean": 0.057016704080219804,
+      "ci_low": -0.007043149454642068,
+      "ci_high": 0.12275740165773988,
+      "excludes_zero": false
+    },
+    "raw_delta_content": {
+      "n": 197,
+      "mean": 0.2020486001171134,
+      "ci_low": 0.14580662179795015,
+      "ci_high": 0.2608338062495447,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 197,
+      "mean": 0.7880058290465229,
+      "ci_low": 0.6920326754148236,
+      "ci_high": 0.8872655972384559,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 197,
+      "mean": 0.8379152743565401,
+      "ci_low": 0.6755965027494514,
+      "ci_high": 1.0293645653588455,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 197,
+      "mean": 0.07235568821769922,
+      "ci_low": -0.009746704499142512,
+      "ci_high": 0.1446018179245154,
+      "excludes_zero": false,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.838 [0.676, 1.029]",
+    "calib_retention_report": "0.072 [-0.010, 0.145]"
+  },
+  {
+    "decoder": "icae_ft",
+    "domain": "prose",
+    "n": 198,
+    "compressor_delta_content": {
+      "n": 198,
+      "mean": 0.10692431395779355,
+      "ci_low": 0.04784244579272439,
+      "ci_high": 0.16393582327197295,
+      "excludes_zero": true
+    },
+    "compressor_delta_calib": {
+      "n": 198,
+      "mean": -0.6445462415700384,
+      "ci_low": -0.7081651008509174,
+      "ci_high": -0.5813754117092814,
+      "excludes_zero": true
+    },
+    "raw_delta_content": {
+      "n": 198,
+      "mean": 0.1951197406744008,
+      "ci_low": 0.1349364064697125,
+      "ci_high": 0.25133672374857896,
+      "excludes_zero": true
+    },
+    "raw_delta_calib": {
+      "n": 198,
+      "mean": 0.04309418214122868,
+      "ci_low": 0.011762310052290559,
+      "ci_high": 0.08690777247315366,
+      "excludes_zero": true
+    },
+    "content_retention": {
+      "n": 198,
+      "mean": 0.5479933172739284,
+      "ci_low": 0.29738151464031803,
+      "ci_high": 0.7724359847519349,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "calib_retention": {
+      "n": 198,
+      "mean": -14.956688108332697,
+      "ci_low": -56.535674196858444,
+      "ci_high": -7.014927168788442,
+      "excludes_zero": true,
+      "n_defined": 10000
+    },
+    "content_retention_report": "0.548 [0.297, 0.772]",
+    "calib_retention_report": "-14.957 [-56.536, -7.015] (negative numerator)"
+  }
+]

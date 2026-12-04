@@ -1,0 +1,20 @@
+{
+  "cache": "<cluster>/omni-agent-memory/outputs/phase1_v2eval11_shared_v4_32k/samples_v4.pt",
+  "checkpoint": "<cluster>/omni-agent-memory/outputs/phase1_qformer_v2eval11_32k_s500/step_000500.pt",
+  "checkpoint_step": 500,
+  "depths": [
+    1,
+    2,
+    4,
+    6,
+    10,
+    20
+  ],
+  "generate": true,
+  "model_path": "<cluster>/omni-agent-memory/models/MiniCPM5-2.6B-step50-hf.chat_template_v1.2.0",
+  "note": "Reload path only. The in-run 0.601757 number from the 8-rank training log is not a baseline for this file.",
+  "split": "val",
+  "tokenizer_fingerprint": "16818ab4115cc9eab50bbdad2bfc2eb731c522aabd119950b6350f7694994bf2",
+  "trainable_parameters": 67678208,
+  "world_size": 2
+}

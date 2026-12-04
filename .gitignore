@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.pth
+*.safetensors
+*.bin
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+release_bundle.tar.gz
+*.log
+build/
+dist/
+*.egg-info/

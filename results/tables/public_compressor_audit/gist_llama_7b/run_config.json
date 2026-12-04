@@ -1,0 +1,25 @@
+{
+  "base": "<cluster>/compressors/llama-7b",
+  "bf16_decision": "bf16 cache paths differ by 0.125 logits and 0.029 NLL after fp32 attention, above the 1e-2 gate, so samples are scored in fp32",
+  "boot_seed": 42,
+  "cuda": "NVIDIA H100 80GB HBM3",
+  "diff": "<cluster>/compressors/llama-7b-gist-1",
+  "gist_id": 32000,
+  "history": 1024,
+  "max_position": 2048,
+  "model": "jayelm/llama-7b-gist-1",
+  "n_boot": 10000,
+  "num_gist_tokens": 1,
+  "python": "<cluster>/omni-agent-memory/venvs/g0-tf4463/bin/python",
+  "rope": "continuation positions start at gist_index + num_gist_tokens; mismatch uses the donor gist_index",
+  "scoring_dtype": "float32",
+  "split_policy": "swe val only; compact-bench first 40 sha256(sample_id) dev sessions; locomo validation only",
+  "target": 256,
+  "tasks": [
+    "compact",
+    "locomo",
+    "swe"
+  ],
+  "torch": "2.11.0+cu130",
+  "transformers": "4.46.3"
+}

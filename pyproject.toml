@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-or-calibration"
+version = "0.1.0"
+description = "Mismatch audit for context compressors: separate calibration gain from instance-content gain."
+readme = "README.md"
+license = "MIT AND Apache-2.0"  # Apache-2.0: adapted code, see THIRD_PARTY_NOTICES.md
+license-files = ["LICENSE", "LICENSES/*", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "THUNLP" }]
+requires-python = ">=3.10"
+# The decomposition, bootstrap, table rebuild, tests and examples use only the
+# standard library.  Model-side audits need the "audit" extra plus upstream
+# compressor repos and weights (docs/env.md).
+dependencies = []
+
+[project.optional-dependencies]
+audit = [
+    "torch>=2.1.0",
+    "transformers>=4.40.0",
+    "numpy>=1.24.0",
+    "safetensors>=0.4.0",
+    "accelerate>=0.27.0",
+    "sentencepiece>=0.1.99",
+    "pandas>=2.0.0",
+    "pyarrow>=14.0.0",
+]
+[project.urls]
+Repository = "https://github.com/thunlp/Memory-or-Calibration"
+
+[tool.setuptools.packages.find]
+include = ["calibrate*"]
+namespaces = false  # calibrate/compressors/* are standalone scripts, not packages
