@@ -14,11 +14,11 @@
 
 </div>
 
-## 动态
+## 📰 动态
 
 - 2026-12：博客发布（[中文](https://renjialin.notion.site/Memory-or-Calibration-Auditing-Whether-Context-Compressors-Actually-Encode-Instance-History-4295ee982aa981bc8eeeff66c5c80b73) · [English](https://renjialin.notion.site/Memory-or-Calibration-Auditing-Whether-Context-Compressors-Actually-Encode-Instance-History-42c5ee982aa9800eadd9c772c8d041c1)）。
 
-## 主要发现
+## 🔍 主要发现
 
 **大部分 NLL 降幅并不依赖当前样本的历史。** 把样本的 memory 换成另一条轨迹的，自训 Q-Former 仍能拿到 99.6% 的总降幅，AutoCompressor 拿到 69.8%，ICAE 预训练版拿到 78%–86%。在未见过的短指令上偏差走向反方向：Gist 在 Alpaca+ 上接另一条指令的 memory 反而会推高 NLL，导致总降幅（+0.605）只有内容项（+1.246）的一半左右。
 
@@ -28,7 +28,7 @@
 
 这三条发现都来自同一个改动：把默认对照从“不接 memory”换成“接另一条同类样本的 memory”。只需多算一次前向，总降幅就能拆成校准项和内容项（见“方法”）。校准本身是有用的领域先验，并非噪声；问题在于只看总降幅会把两者混在一起。
 
-## 方法
+## 🧪 方法
 
 每个窗口都在同一个冻结解码器下计算五种条件：
 
@@ -48,7 +48,7 @@ Delta_content = NLL(Mismatch) - NLL(Gold)       只有配上自己的记忆才�
 
 每条样本都严格满足 `Delta_total = Delta_calib + Delta_content`（残差为 0.0）。对照样本按 group id 向后环形扫描，取第一条来自不同轨迹的样本，保证不会配到自己。置信区间由 10k 次配对 bootstrap 计算（种子 42），完整协议见 [`docs/method.md`](docs/method.md)。
 
-## 结果
+## 📊 结果
 
 主表代表格点（`Delta_total / Delta_calib / Delta_content`，单位：nat）：
 
@@ -71,7 +71,7 @@ Delta_content = NLL(Mismatch) - NLL(Gold)       只有配上自己的记忆才�
 
 </div>
 
-## 快速开始
+## 🚀 快速开始
 
 ```bash
 python -m pip install -e .                 # 只用标准库
@@ -81,12 +81,12 @@ python examples/decompose_one_cell.py      # 重算一个主表格点（--list �
 
 如需从头重跑完整审计，请先准备上游权重：安装 `.[audit]`，按 [`docs/env.md`](docs/env.md) 的目录结构设置 `MOC_ROOT`，再运行对应脚本（例如 `python calibrate/audit/audit_public_icae.py --help`）。
 
-## 数据与模型
+## 📦 数据与模型
 
 本仓库不附带任何模型权重，各压缩器 checkpoint 请从对应的 Hugging Face 项目下载。SWE-bench、Compact-Bench、LoCoMo、Alpaca+、CodeSearchNet、Hermes 与 GSM8K 均保留各自原有许可证。仓库内仅包含派生的窗口 ID、构造脚本以及 NLL / 动作评测输出，不含原始语料；详见 [`docs/data.md`](docs/data.md) 与 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 <details>
-<summary>目录结构</summary>
+<summary>📁 目录结构</summary>
 
 ```text
 calibrate/
@@ -107,7 +107,7 @@ tests/            CPU 自检
 
 </details>
 
-## 引用
+## 📚 引用
 
 ```bibtex
 @misc{ren2026memoryorcalibration,
@@ -117,6 +117,6 @@ tests/            CPU 自检
 }
 ```
 
-## 许可
+## ⚖️ 许可
 
 MIT。`calibrate/audit/audit_public_gist.py` 里的 LLaMA 前向代码改编自 Hugging Face transformers 与 gisting，仍按 Apache-2.0 发布（[`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt)）。上游模型与数据保留各自许可证，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。

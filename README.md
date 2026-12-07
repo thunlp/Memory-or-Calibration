@@ -14,11 +14,11 @@
 
 </div>
 
-## News
+## 📰 News
 
 - 2026-12: blog post released ([English](https://renjialin.notion.site/Memory-or-Calibration-Auditing-Whether-Context-Compressors-Actually-Encode-Instance-History-42c5ee982aa9800eadd9c772c8d041c1) · [中文](https://renjialin.notion.site/Memory-or-Calibration-Auditing-Whether-Context-Compressors-Actually-Encode-Instance-History-4295ee982aa981bc8eeeff66c5c80b73)).
 
-## What we find
+## 🔍 What we find
 
 **Most of the NLL reduction doesn't come from the current sample's history.** Replace a sample's memory with another trajectory's, and our Q-Former still keeps 99.6% of its total NLL reduction—AutoCompressor keeps 69.8%, and pretrained ICAE keeps 78–86%. On unseen short instructions, the distortion flips sign: for Gist on Alpaca+, another instruction's memory raises NLL instead of lowering it, pulling total reduction (+0.605 nats) down to roughly half the content term (+1.246).
 
@@ -28,7 +28,7 @@
 
 All three findings come from one change: compare each window against another in-domain sample's memory instead of no memory. That single extra forward pass splits total NLL reduction into a calibration term and a content term (see Method). Calibration isn't useless—it's a real domain prior. The issue is that total NLL reduction mixes it with instance content.
 
-## Method
+## 🧪 Method
 
 We score each window under five conditions using the same frozen decoder:
 
@@ -48,7 +48,7 @@ Delta_content = NLL(Mismatch) - NLL(Gold)       gain that needs the matched memo
 
 By construction, `Delta_total = Delta_calib + Delta_content` holds exactly on every per-sample row (residual 0.0). To pick a donor, we scan forward in a ring to the next trajectory with a different group id, so no sample is ever paired with itself. Confidence intervals use 10k paired bootstrap resamples (seed 42); full protocol details are in [`docs/method.md`](docs/method.md).
 
-## Results
+## 📊 Results
 
 Representative cells from the main table, reported as `Delta_total / Delta_calib / Delta_content` (NLL, in nats):
 
@@ -71,7 +71,7 @@ Calibration dominates the first three rows, while Activation Beacon puts 45% of 
 
 </div>
 
-## Quick start
+## 🚀 Quick start
 
 ```bash
 python -m pip install -e .                 # standard library only
@@ -81,12 +81,12 @@ python examples/decompose_one_cell.py      # recompute one Table 1 cell (--list 
 
 To run full audits from scratch, you'll need the upstream weights: install `.[audit]`, set `MOC_ROOT` to a workspace matching [`docs/env.md`](docs/env.md), and run e.g. `python calibrate/audit/audit_public_icae.py --help`.
 
-## Data and models
+## 📦 Data and models
 
 We don't ship any model weights—download the compressor checkpoints from their original Hugging Face repos. SWE-bench, Compact-Bench, LoCoMo, Alpaca+, CodeSearchNet, Hermes, and GSM8K remain under their own licenses. This repo includes only derived window IDs, construction scripts, and NLL/action outputs, not the raw source corpora. See [`docs/data.md`](docs/data.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 <details>
-<summary>Repository layout</summary>
+<summary>📁 Repository layout</summary>
 
 ```text
 calibrate/
@@ -107,7 +107,7 @@ tests/            CPU-only checks
 
 </details>
 
-## Citation
+## 📚 Citation
 
 ```bibtex
 @misc{ren2026memoryorcalibration,
@@ -117,6 +117,6 @@ tests/            CPU-only checks
 }
 ```
 
-## License
+## ⚖️ License
 
 MIT. The LLaMA forward pass in `calibrate/audit/audit_public_gist.py` is adapted from Hugging Face transformers and gisting and stays under Apache-2.0 ([`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt)). Upstream checkpoints and datasets keep their own licenses; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
