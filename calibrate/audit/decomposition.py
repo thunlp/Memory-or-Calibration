@@ -29,7 +29,7 @@ def identity_residual(recent: float, gold: float, mismatch: float) -> float:
 def choose_partner(index: int, group_ids: Sequence[str]) -> int | None:
     """Ring-scan forward until a different group is found.
 
-    This is the historical `choose_partner` rule used for the non-stratified
+    This is the ring-scan rule used for the non-stratified
     audits.  The drift-donor convention instead reads
     `conditions.MismatchMemory.mismatch_partner_sample` from
     `donor_drift/samples.jsonl`.

@@ -1,7 +1,7 @@
 # Figures
 
-The figures of the blog post and the paper draft, as PDF (vector) and PNG.
-File names keep the draft's figure numbers, so gaps in the numbering are
+The figures of the blog post and the paper, as PDF (vector) and PNG.
+File names keep the paper's figure numbers, so gaps in the numbering are
 expected. Every value drawn comes from the files listed in the last column;
 the plotting scripts themselves are not shipped.
 

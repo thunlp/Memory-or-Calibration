@@ -12,9 +12,8 @@
 | `t6_step_curves.csv`, `t6_step_curves.md` | human-readable views | same data as `t6_step_curves.json` |
 | `table_manifest.json` | machine-readable index | place in the write-up, generator, build type and inputs of every table file |
 
-There is no `t5`: that table belongs to a separate study and is not part of
-this release. The numbering follows the original internal
-tables and is kept so that numbers in the write-up stay traceable.
+There is no `t5` in this repository: the table numbering follows the write-up,
+so the `t5` slot is unused and the other numbers stay traceable.
 
 `public_compressor_audit/` holds the run-level summaries (bootstrap output,
 run config, sha256, unit tests) behind `t1_swe.json`. `supplements/` holds the

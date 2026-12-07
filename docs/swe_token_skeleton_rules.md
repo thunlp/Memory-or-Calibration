@@ -1,7 +1,7 @@
 # SWE trajectories: skeleton vs content tokens (appendix token decomposition)
 
-Summary of the internal analysis and the `audit_token_type_calib.py`
-implementation; matches the skeleton/content tables in the paper appendix.
+The token-type analysis used by `audit_token_type_calib.py`; matches the
+skeleton/content tables in the paper appendix.
 
 - **Skeleton**: XML tag names, angle brackets, attribute names, equals signs and
   quotes, `CDATA` delimiters, `<|im_end|>`, and whitespace that only separates

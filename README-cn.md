@@ -36,7 +36,7 @@ scripts/          重建表、一键 CPU 复现、集群启动模板
 results/
   tables/         论文表格 JSON 与汇总
   per_sample/     逐样本 NLL / 动作指标（2.24 万行，74 个文件）
-  reports/        各实验的协议细节与注意事项（英文）
+  reports/        各实验的协议细节与注意事项
 docs/             方法、数据、环境、复现说明
 figures/          博客与论文用图（PDF、PNG）及其数据来源
 examples/         用仓库里的逐样本数据重算主表格点和同仓库分层（CPU，只用标准库）

@@ -20,6 +20,5 @@
 | `scoring.py` | shared target-token NLL scoring for the Q-Former audits |
 | `behavior_arms.py`, `export_behavior_metrics.py` | action-level arms and metric export (`t4_action.json`) |
 
-Scripts still encode the execution machine's original data/checkpoint paths in
-some places. Override those paths before a fresh run; the checked-in results do
-not require re-scoring.
+Input paths resolve under `MOC_ROOT` (see `docs/env.md`); set it to your own
+workspace before a fresh run. The checked-in results do not require re-scoring.

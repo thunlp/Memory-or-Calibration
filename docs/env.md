@@ -7,8 +7,8 @@ The published audits were produced with the pinned environment
 
 All audit scripts under `calibrate/` and the launch scripts under `scripts/` and
 `calibrate/**/submit_*.sh` read one environment variable, `MOC_ROOT` (default
-`~/moc_workspace`). Set it to a directory laid out like the original workspace,
-or symlink your own copies into it:
+`~/moc_workspace`). Set it to a directory laid out like the one below, or
+symlink your own copies into it:
 
 ```
 $MOC_ROOT/
@@ -34,7 +34,7 @@ export MOC_ROOT=/path/to/workspace
 
 Weights and raw corpora are not shipped; obtain them from their upstream
 Hugging Face pages (see `THIRD_PARTY_NOTICES.md`). The `submit_*.sh` files are
-historical cluster templates and may need scheduler-specific edits.
+cluster launch templates and may need scheduler-specific edits.
 
 ## Minimal requirements
 
@@ -48,10 +48,10 @@ repositories and downloaded weights.
 
 ## Known pitfalls
 
-1. The cluster pods do not have outbound GitHub/Hugging Face access. Stage
-   weights and datasets on shared storage before launching.
-2. The base image's default Python may load a `transformers` version without
-   `is_torch_fx_available`; use a virtualenv with the versions above.
+1. If the machine has no outbound GitHub/Hugging Face access, stage weights and
+   datasets on shared storage before launching.
+2. If the container's default Python loads a `transformers` version without
+   `is_torch_fx_available`, use a virtualenv with the versions above.
 3. Q-Former/BF16 audit paths should use `torch.inference_mode()`; without it,
    long 32K forwards build autograd graphs and exhaust 80GB H100 memory.
 4. Beacon's remote code imports `deepspeed` at module import time. Use the
