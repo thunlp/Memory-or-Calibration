@@ -14,9 +14,8 @@ Our code is MIT-licensed. The following upstream assets are **not** bundled:
 - Hermes function-calling data
 - GSM8K
 
-Each remains governed by its original license. Do not add weights or raw data
-to a public repository without checking those terms. Change the root LICENSE
-if any upstream license is incompatible with MIT.
+Each remains governed by its original license. The Gist weight diff is
+released under CC BY-NC 4.0.
 
 ## Adapted source code
 
@@ -30,6 +29,6 @@ remain under their original license.
 The changes are described in the header of the file. Neither transformers
 v4.28.0 nor gisting at `af62a64` ships a NOTICE file.
 
-Code that is only imported at run time from a user-provided checkout
-(AutoCompressors, gisting's `src/data/gist.py`, ICAE, Activation Beacon remote
-code) is not redistributed here.
+Code that is only imported at run time from an external repository or the
+Hugging Face Hub (`trust_remote_code`) — AutoCompressors, gisting's
+`src/data/gist.py`, ICAE, Activation Beacon — is not redistributed here.
